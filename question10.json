@@ -1,0 +1,4 @@
+{"_id":{"$oid":"68c1fae7f6bd98ea43dd6358"},"customerCount":36935,"customerSegment":"VIP"}
+{"_id":{"$oid":"68c1fae7f6bd98ea43dd6359"},"customerCount":1750,"customerSegment":"Silver"}
+{"_id":{"$oid":"68c1fae7f6bd98ea43dd635a"},"customerCount":4344,"customerSegment":"Gold"}
+{"_id":{"$oid":"68c1fae7f6bd98ea43dd635b"},"customerCount":246,"customerSegment":"Bronze"}

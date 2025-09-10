@@ -1,0 +1,5 @@
+{"_id":{"$oid":"68c1faa4f6bd98ea43dcc240"},"name":"Windshield Wipers Model O53","categoryId":6,"price":5049}
+{"_id":{"$oid":"68c1faa4f6bd98ea43dcc241"},"name":"Cotton Shirt Model B734","categoryId":2,"price":5049}
+{"_id":{"$oid":"68c1faa4f6bd98ea43dcc242"},"name":"Air Filter Model F777","categoryId":6,"price":5049}
+{"_id":{"$oid":"68c1faa4f6bd98ea43dcc243"},"name":"Science Magazine Model M117","categoryId":5,"price":5049}
+{"_id":{"$oid":"68c1faa4f6bd98ea43dcc244"},"name":"Toy Car Model D996","categoryId":8,"price":5049}

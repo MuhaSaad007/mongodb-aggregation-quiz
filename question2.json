@@ -1,0 +1,5 @@
+{"_id":{"$oid":"68c1fa99f6bd98ea43dcc23b"},"totalRevenue":132738495,"status":"delivered"}
+{"_id":{"$oid":"68c1fa99f6bd98ea43dcc23c"},"totalRevenue":132216548,"status":"pending"}
+{"_id":{"$oid":"68c1fa99f6bd98ea43dcc23d"},"totalRevenue":132139747,"status":"confirmed"}
+{"_id":{"$oid":"68c1fa99f6bd98ea43dcc23e"},"totalRevenue":131751580,"status":"cancelled"}
+{"_id":{"$oid":"68c1fa99f6bd98ea43dcc23f"},"totalRevenue":131575085,"status":"shipped"}

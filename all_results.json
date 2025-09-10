@@ -1,0 +1,90 @@
+{
+  "question1": {
+    "_id": {
+      "$oid": "68c1fa8ff6bd98ea43dcc23a"
+    },
+    "totalActiveUsers": 45040
+  },
+  "question2": {
+    "_id": {
+      "$oid": "68c1fa99f6bd98ea43dcc23b"
+    },
+    "totalRevenue": 132738495,
+    "status": "delivered"
+  },
+  "question3": {
+    "_id": {
+      "$oid": "68c1faa4f6bd98ea43dcc240"
+    },
+    "name": "Windshield Wipers Model O53",
+    "categoryId": 6,
+    "price": 5049
+  },
+  "question4": {
+    "_id": {
+      "$oid": "68c1faaef6bd98ea43dcc245"
+    },
+    "departmentName": "Human Resources",
+    "employeeCount": 982,
+    "avgSalary": 55117.56
+  },
+  "question5": {
+    "_id": {
+      "$oid": "68c1fab6f6bd98ea43dcc24a"
+    },
+    "productCount": 3180,
+    "categoryName": "Beauty"
+  },
+  "question6": {
+    "_id": {
+      "$oid": "68c1fabff6bd98ea43dcc252"
+    },
+    "totalOrders": 3,
+    "customerName": "Omar Abdullah",
+    "totalSpent": 36783,
+    "avgOrderValue": 12261.0
+  },
+  "question7": {
+    "_id": {
+      "$oid": "68c1fac7f6bd98ea43dd01a0"
+    },
+    "orderCount": 1659,
+    "month": 1,
+    "totalRevenue": 11053667
+  },
+  "question8": {
+    "_id": {
+      "$oid": "68c1fad5f6bd98ea43dd01ac"
+    },
+    "totalQuantity": 25,
+    "productName": "Lipstick Model O71",
+    "categoryName": "Beauty",
+    "totalRevenue": 25256
+  },
+  "question9": {
+    "_id": {
+      "$oid": "68c1fae3f6bd98ea43dd6353"
+    },
+    "branchName": "Assiut Branch",
+    "transactionCount": 38938,
+    "totalVolume": 976793401,
+    "avgAmount": 25085.86
+  },
+  "question10": {
+    "_id": {
+      "$oid": "68c1fae7f6bd98ea43dd6358"
+    },
+    "customerCount": 36935,
+    "customerSegment": "VIP"
+  },
+  "question11": {
+    "_id": {
+      "$oid": "68c1faf0f6bd98ea43dd635c"
+    },
+    "employeeName": "Employee 7",
+    "departmentName": "Marketing",
+    "salary": 67819,
+    "deptAvgSalary": 54294.29,
+    "salaryDifference": 13524.71
+  }
+}

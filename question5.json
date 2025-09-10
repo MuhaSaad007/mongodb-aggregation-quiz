@@ -1,0 +1,8 @@
+{"_id":{"$oid":"68c1fab6f6bd98ea43dcc24a"},"productCount":3180,"categoryName":"Beauty"}
+{"_id":{"$oid":"68c1fab6f6bd98ea43dcc24b"},"productCount":3174,"categoryName":"Electronics"}
+{"_id":{"$oid":"68c1fab6f6bd98ea43dcc24c"},"productCount":3165,"categoryName":"Sports"}
+{"_id":{"$oid":"68c1fab6f6bd98ea43dcc24d"},"productCount":3156,"categoryName":"Clothing"}
+{"_id":{"$oid":"68c1fab6f6bd98ea43dcc24e"},"productCount":3140,"categoryName":"Toys"}
+{"_id":{"$oid":"68c1fab6f6bd98ea43dcc24f"},"productCount":3087,"categoryName":"Books"}
+{"_id":{"$oid":"68c1fab6f6bd98ea43dcc250"},"productCount":3052,"categoryName":"Home & Garden"}
+{"_id":{"$oid":"68c1fab6f6bd98ea43dcc251"},"productCount":3046,"categoryName":"Automotive"}

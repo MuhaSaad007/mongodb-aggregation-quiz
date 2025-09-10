@@ -1,0 +1,5 @@
+{"_id":{"$oid":"68c1faaef6bd98ea43dcc245"},"departmentName":"Human Resources","employeeCount":982,"avgSalary":55117.56}
+{"_id":{"$oid":"68c1faaef6bd98ea43dcc246"},"departmentName":"Finance","employeeCount":1086,"avgSalary":54793.61}
+{"_id":{"$oid":"68c1faaef6bd98ea43dcc247"},"departmentName":"Information Technology","employeeCount":911,"avgSalary":55200.18}
+{"_id":{"$oid":"68c1faaef6bd98ea43dcc248"},"departmentName":"Sales","employeeCount":1014,"avgSalary":55536.41}
+{"_id":{"$oid":"68c1faaef6bd98ea43dcc249"},"departmentName":"Marketing","employeeCount":1007,"avgSalary":54294.29}

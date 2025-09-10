@@ -1,0 +1,5 @@
+{"_id":{"$oid":"68c1fae3f6bd98ea43dd6353"},"branchName":"Assiut Branch","transactionCount":38938,"totalVolume":976793401,"avgAmount":25085.86}
+{"_id":{"$oid":"68c1fae3f6bd98ea43dd6354"},"branchName":"Giza Branch","transactionCount":39785,"totalVolume":1000010329,"avgAmount":25135.36}
+{"_id":{"$oid":"68c1fae3f6bd98ea43dd6355"},"branchName":"Mansoura Branch","transactionCount":40353,"totalVolume":1007010855,"avgAmount":24955.04}
+{"_id":{"$oid":"68c1fae3f6bd98ea43dd6356"},"branchName":"Alexandria Branch","transactionCount":40930,"totalVolume":1027471467,"avgAmount":25103.14}
+{"_id":{"$oid":"68c1fae3f6bd98ea43dd6357"},"branchName":"Cairo Main Branch","transactionCount":39994,"totalVolume":999587150,"avgAmount":24993.43}

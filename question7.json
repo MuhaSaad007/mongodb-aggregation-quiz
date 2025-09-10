@@ -1,0 +1,12 @@
+{"_id":{"$oid":"68c1fac7f6bd98ea43dd01a0"},"orderCount":1659,"month":1,"totalRevenue":11053667}
+{"_id":{"$oid":"68c1fac7f6bd98ea43dd01a1"},"orderCount":1699,"month":2,"totalRevenue":11060113}
+{"_id":{"$oid":"68c1fac7f6bd98ea43dd01a2"},"orderCount":1736,"month":3,"totalRevenue":11269321}
+{"_id":{"$oid":"68c1fac7f6bd98ea43dd01a3"},"orderCount":1716,"month":4,"totalRevenue":11228538}
+{"_id":{"$oid":"68c1fac7f6bd98ea43dd01a4"},"orderCount":1664,"month":5,"totalRevenue":10942474}
+{"_id":{"$oid":"68c1fac7f6bd98ea43dd01a5"},"orderCount":1653,"month":6,"totalRevenue":10831525}
+{"_id":{"$oid":"68c1fac7f6bd98ea43dd01a6"},"orderCount":1698,"month":7,"totalRevenue":11253203}
+{"_id":{"$oid":"68c1fac7f6bd98ea43dd01a7"},"orderCount":1630,"month":8,"totalRevenue":10952581}
+{"_id":{"$oid":"68c1fac7f6bd98ea43dd01a8"},"orderCount":1626,"month":9,"totalRevenue":10650472}
+{"_id":{"$oid":"68c1fac7f6bd98ea43dd01a9"},"orderCount":1690,"month":10,"totalRevenue":11134213}
+{"_id":{"$oid":"68c1fac7f6bd98ea43dd01aa"},"orderCount":1691,"month":11,"totalRevenue":11270271}
+{"_id":{"$oid":"68c1fac7f6bd98ea43dd01ab"},"orderCount":1680,"month":12,"totalRevenue":11064599}
